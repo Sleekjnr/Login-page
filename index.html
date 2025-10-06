@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin log in</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>WELCOME</h1>
+    <div class="container">
+      <p id="log">Login page</p>
+      <label for="email">Email</label>
+      <input
+        type="email"
+        name="email"
+        id="email"
+        required
+        placeholder="Email"
+      />
+      <label for="password">password</label>
+      <input
+        type="password"
+        name="password"
+        id="password"
+        placeholder="Password"
+        required
+        maxlength="8"
+      />
+      <button class="btn" onclick="login()">log in</button>
+      <p id="error"></p>
+
+      <script src="index.js"></script>
+    </div>
+  </body>
+</html>
